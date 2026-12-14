@@ -19,3 +19,19 @@ signal_username: wthej.01
 
 # Build settings
 markdown: kramdown
+permalink: /blog/:title/
+plugins:
+  - jekyll-redirect-from
+
+# Collections
+collections:
+  stories:
+    output: true
+    permalink: /stories/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: stories
+    values:
+      layout: post
