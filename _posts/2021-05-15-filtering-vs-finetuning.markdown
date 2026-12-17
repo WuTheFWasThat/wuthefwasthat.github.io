@@ -3,6 +3,8 @@ layout: post
 title:  "Filtering vs finetuning: intuitions on training anti-racist machines"
 date:   2021-05-15 10:18:32 -0700
 categories: machinelearning ethics
+redirect_from:
+  - /machinelearning/ethics/2021/05/15/filtering-vs-finetuning.html
 comments: true
 ---
 

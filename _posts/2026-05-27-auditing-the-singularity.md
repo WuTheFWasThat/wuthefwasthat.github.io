@@ -3,6 +3,8 @@ layout: post
 title:  "Auditing the singularity"
 date:   2026-05-27
 categories: ai oversight auditing
+redirect_from:
+  - /ai/oversight/auditing/2026/05/27/auditing-the-singularity.html
 comments: true
 ---
 

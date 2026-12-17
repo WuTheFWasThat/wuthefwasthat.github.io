@@ -3,6 +3,8 @@ layout: post
 title:  "Cheating in game simulations"
 date:   2016-03-06 10:18:32 -0700
 categories: programming
+redirect_from:
+  - /programming/2016/03/06/cheating-in-game-simulations.html
 comments: true
 ---
 

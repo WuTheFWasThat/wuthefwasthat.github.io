@@ -3,6 +3,8 @@ layout: post
 title:  "Smart TODO scheduling"
 date:   2018-12-03
 categories: productivity
+redirect_from:
+  - /productivity/2018/12/03/smart-scheduling.html
 comments: true
 ---
 

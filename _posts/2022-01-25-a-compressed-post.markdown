@@ -3,6 +3,8 @@ layout: post
 title:  "A compressed post"
 date:   2022-01-25 04:04:00 -0700
 categories:
+redirect_from:
+  - /2022/01/25/a-compressed-post.html
 comments: true
 ---
 

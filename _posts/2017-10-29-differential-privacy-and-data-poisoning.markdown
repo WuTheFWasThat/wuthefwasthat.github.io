@@ -3,6 +3,8 @@ layout: post
 title:  "Differential privacy and data poisoning"
 date:   2017-10-29 12:35:32 -0700
 categories: privacy security machine-learning
+redirect_from:
+  - /privacy/security/machine-learning/2017/10/29/differential-privacy-and-data-poisoning.html
 comments: true
 ---
 

@@ -3,6 +3,8 @@ layout: post
 title:  "Homomorphic encryption"
 date:   2013-03-21 10:18:32 -0700
 categories: computerscience
+redirect_from:
+  - /computerscience/2013/03/21/homomorphic-encryption.html
 comments: true
 ---
 
